@@ -1,9 +1,9 @@
 # .rami.yaml
 #
 # Per-repository configuration for Rami Code Review (https://rami.reviews).
-# Every value below is set to Rami's current default, so this file changes no
-# behavior — it exists to make this repository's setup visible and to serve as a
-# documented reference for what a real .rami.yaml looks like.
+# Every value below is set to Rami's current default, except the review language,
+# which is set to English so that every visitor can read the reviews here. The file
+# also serves as a documented reference for what a real .rami.yaml looks like.
 #
 # You can also manage these settings from the web console:
 # https://rami.reviews/console#repository-configuration
@@ -24,8 +24,8 @@ webhook:
 repo:
   # Language Rami writes its review in.
   # Type: string. One of: en, ja, ko. Default: unset — follow the organization
-  # or account language. (Left commented so this file pins nothing.)
-  # lang: en
+  # or account language. Set here because this public demo is in English.
+  lang: en
 
 # Settings that shape the review itself.
 review:

@@ -123,7 +123,7 @@ If you already have a pull request open here, the one-liner is:
 
 Rami reads an optional [`.rami.yaml`](.rami.yaml) at the repository root.
 
-This repository includes one pinned to the current defaults, so it mostly acts as a reference. You can use it to control things like review language, tone, auto-approval, and whether findings can fail CI.
+This repository includes one that sets the review language to English and keeps the current defaults for everything else, so it mostly acts as a reference. You can use it to control things like review language, tone, auto-approval, and whether findings can fail CI.
 
 If you want to experiment, changing `.rami.yaml` in your fork is a good way to do it.
 
